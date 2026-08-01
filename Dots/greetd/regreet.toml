@@ -1,0 +1,7 @@
+[commands]
+reboot = [ "systemctl", "reboot" ]
+poweroff = [ "systemctl", "poweroff" ]
+
+[background]
+path = "/home/Marko/eh3.jpg"
+fit = "cover"

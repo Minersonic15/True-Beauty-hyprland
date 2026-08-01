@@ -1,0 +1,115 @@
+(defwidget hello_computer []
+  (box :class "computer-box"
+       :orientation "h"
+       :space-evenly false
+    "remove ads $9.99"))
+
+(defwindow computer_corner []
+  :monitor 1
+  :geometry (geometry :x "20px"
+                      :y "20px"
+                      :width "200px"
+                      :height "40px"
+                      :anchor "bottom right")
+  :stacking "overlay"
+  :reserve (struts :distance "0px" :side "bottom")
+  :windowtype "dock"
+  :wm-ignore false
+  (hello_computer))
+
+(defwidget computer []
+  (box :class "computer-box"
+       :orientation "h"
+       :space-evenly false
+    "SUper COol ass computer!!"))
+
+;; Notice we use a variable 'id' for the monitor field
+
+(defwindow top [id]
+  :monitor 1
+  :geometry (geometry :x "20px"
+                      :y "20px"
+                      :width "1000px"
+                      :height "50px"
+                      :anchor "top center")
+  :stacking "overlay"
+  :reserve (struts :distance "0px" :side "bottom")
+  :windowtype "dock"
+  :wm-ignore false
+  (computer))
+
+;; Notice we use a variable 'id' for the monitor field
+(defwindow computer_corner1 [id]
+  :monitor 0
+  :geometry (geometry :x "20px"
+                      :y "20px"
+                      :width "200px"
+                      :height "50px"
+                      :anchor "bottom center")
+  :stacking "overlay"
+  :reserve (struts :distance "0px" :side "bottom")
+  :windowtype "dock"
+  :wm-ignore false
+  (hello_computer))
+
+
+(defwindow top1 [id]
+  :monitor id
+  :geometry (geometry :x "20px"
+                      :y "20px"
+                      :width "400px"
+                      :height "50px"
+                      :anchor "top center")
+  :stacking "overlay"
+  :reserve (struts :distance "0px" :side "bottom")
+  :windowtype "dock"
+  :wm-ignore false
+  (computer))
+
+
+
+
+;; Notice we use a variable 'id' for the monitor field
+(defwindow computer_corner2 [id]
+  :monitor 1
+  :geometry (geometry :x "60px"
+                      :y "250px"
+                      :width "200px"
+                      :height "90px"
+                      :anchor "top left")
+  :stacking "overlay"
+  :reserve (struts :distance "0px" :side "bottom")
+  :windowtype "dock"
+  :wm-ignore false
+  (hello_computer))
+
+
+;; Notice we use a variable 'id' for the monitor field
+(defwindow computer_corner3 [id]
+  :monitor 0
+  :geometry (geometry :x "60px"
+                      :y "260px"
+                      :width "200px"
+                      :height "20px"
+                      :anchor "top right")
+  :stacking "overlay"
+  :reserve (struts :distance "0px" :side "bottom")
+  :windowtype "dock"
+  :wm-ignore false
+  (hello_computer))
+
+
+;; Notice we use a variable 'id' for the monitor field
+(defwindow computer_corner4 [id]
+  :monitor 1
+  :geometry (geometry :x "100px"
+                      :y "60px"
+                      :width "200px"
+                      :height "60px"
+                      :anchor "top right")
+  :stacking "overlay"
+  :reserve (struts :distance "0px" :side "bottom")
+  :windowtype "dock"
+  :wm-ignore false
+  (hello_computer))
+
